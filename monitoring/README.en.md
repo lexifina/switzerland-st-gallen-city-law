@@ -6,18 +6,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for St Gallen only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:41 UTC, St Gallen: systematic collection (st.gallen.tlex.ch): 57 addresses read; 0 added, 0 changed, 0 removed; no change; 1 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-11 15:06 UTC, St Gallen: systematic collection (st.gallen.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [St Gallen: systematic collection (st.gallen.tlex.ch)](https://st.gallen.tlex.ch/) | `<act>/` | daily | 2026-12-10 00:41 UTC | no change | watched |
+| [St Gallen: systematic collection (st.gallen.tlex.ch)](https://st.gallen.tlex.ch/) | `<act>/` | daily | 2026-12-10 00:41 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:06](checks/2026-12.md#ch-lexwork-st-gallen-city-20261211t150656z) | lexwork-st-gallen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:07](checks/2026-12.md#ch-lexwork-st-gallen-city-20261211t140713z) | lexwork-st-gallen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:07](checks/2026-12.md#ch-lexwork-st-gallen-city-20261211t130718z) | lexwork-st-gallen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:07](checks/2026-12.md#ch-lexwork-st-gallen-city-20261211t120753z) | lexwork-st-gallen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:21](checks/2026-12.md#ch-lexwork-st-gallen-city-20261211t112159z) | lexwork-st-gallen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:07](checks/2026-12.md#ch-lexwork-st-gallen-city-20261211t100703z) | lexwork-st-gallen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:07](checks/2026-12.md#ch-lexwork-st-gallen-city-20261211t090703z) | lexwork-st-gallen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:29](checks/2026-12.md#ch-lexwork-st-gallen-city-20261211t052940z) | lexwork-st-gallen-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:39](checks/2026-12.md#ch-lexwork-st-gallen-city-20261210t003956z) | lexwork-st-gallen-city | 57 | 0 | 0 | 0 | 1 (0) | no change `verify-differ` | — |
 | [2026-12-09 16:09](checks/2026-12.md#ch-lexwork-st-gallen-city-20261209t160935z) | lexwork-st-gallen-city | 57 | 0 | 0 | 0 | 1 (0) | no change `verify-differ` | — |
 | [2026-12-08 06:14](checks/2026-12.md#ch-lexwork-st-gallen-city-20261208t061444z) | lexwork-st-gallen-city | 58 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |

@@ -1,48 +1,25 @@
 {
- "generated": "2026-12-10T00:55:56Z",
+ "generated": "2026-12-11T15:09:59Z",
  "latest": {
   "lexwork-st-gallen-city|switzerland/st-gallen/st-gallen/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
-    "match_old": 0,
-    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
-    "sampled": 5,
-    "unreadable": 0
-   },
-   "census": {
-    "checked": 49,
-    "current": 173,
-    "gone": 0,
-    "held": 173,
-    "not_at_source": 0,
-    "out_of_scope": 2,
-    "pending": 0,
-    "repo": 173,
-    "source_in_scope": 173
-   },
-   "check_id": "ch-lexwork-st-gallen-city-20261210T003956Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ch-lexwork-st-gallen-city-20261211T150656Z",
    "commits": null,
    "corpus": "switzerland/st-gallen/st-gallen/acts",
-   "error": null,
-   "finished": "2026-12-10T00:41:08Z",
-   "flags": [
-    {
-     "detail": "27 of 106 texts differ from the source",
-     "flag": "verify-differ"
-    }
-   ],
-   "gap": 1,
-   "note": "st.gallen.tlex.ch: index of 175 acts (175 in force); held 173; 0 in force and in scope not held yet, 2 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 49 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "error": "RuntimeError: switzerland-st-gallen-city-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:06:58Z",
+   "flags": [],
+   "gap": 0,
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 57,
+   "requests": 0,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -50,43 +27,11 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "175 entries, 175 in force (st.gallen.tlex.ch)",
+   "snapshot": null,
    "source": "lexwork-st-gallen-city",
-   "started": "2026-12-10T00:39:56Z",
+   "started": "2026-12-11T15:06:56Z",
    "unexplained": 0,
-   "update": {
-    "left_for_next_check": 0,
-    "letters_check_dropped": {},
-    "new": 0,
-    "nothing_new": 27,
-    "parts": [],
-    "pdf_only": 0,
-    "re_read": 0,
-    "unreadable": 0
-   },
-   "verify": {
-    "cycle_days": 7,
-    "examples": [
-     "211.33 (211-33): 2010-01-01",
-     "211.511 (211-511): 2021-08-01",
-     "251.5 (251-5): 2018-01-01",
-     "181.1 (181-1): 2018-01-01",
-     "191.124 (191-124): 2018-01-01",
-     "192.3 (192-3): 2017-05-01",
-     "211.13 (211-13-zure-schule): 2017-08-01",
-     "920.2 (920-2-2): 2018-01-01"
-    ],
-    "held": 173,
-    "method": "each act compared this check (49 of 173: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from st.gallen.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {
-     "48-q365-source-basis-annexes.json": 3
-    },
-    "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
-    "ok": false,
-    "swept": 49,
-    "versions_checked": 106,
-    "versions_differ": 27
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
