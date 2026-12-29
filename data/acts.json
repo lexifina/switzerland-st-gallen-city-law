@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "111-1",
-   "path": "111-1",
+   "path": "1/111-1",
    "id": null,
    "eli": null,
    "title": "Gemeindeordnung",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "113-1",
-   "path": "113-1",
+   "path": "1/113-1",
    "id": null,
    "eli": null,
    "title": "Reglement über das Stadtwappen",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "113-2",
-   "path": "113-2",
+   "path": "1/113-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die Stadtfarben",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "121-1-publikationsreglement",
-   "path": "121-1-publikationsreglement",
+   "path": "1/121-1-publikationsreglement",
    "id": null,
    "eli": null,
    "title": "Reglement über die Amtlichen Bekanntmachungen und die Rechtssammlung",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "123-1",
-   "path": "123-1",
+   "path": "1/123-1",
    "id": "CRS 2017, 111",
    "eli": null,
    "title": "Reglement über die Informationsverbreitung und den Informationszugang (Kommunikationsreglement, KomR)",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "125-1",
-   "path": "125-1",
+   "path": "1/125-1",
    "id": null,
    "eli": null,
    "title": "Reglement über das Vertragsmanagement",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "127-1",
-   "path": "127-1",
+   "path": "1/127-1",
    "id": null,
    "eli": null,
    "title": "Reglement über das Stadtarchiv St.Gallen",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "127-11",
-   "path": "127-11",
+   "path": "1/127-11",
    "id": "CRS 2025-008",
    "eli": null,
    "title": "Benutzungsordnung für das Stadtarchiv St.Gallen",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "127-12-gebuhrentarif-stadtarchiv",
-   "path": "127-12-gebuhrentarif-stadtarchiv",
+   "path": "1/127-12-gebuhrentarif-stadtarchiv",
    "id": "CRS 2025-009",
    "eli": null,
    "title": "Gebührentarif für Dienstleistungen des Stadtarchivs St.Gallen",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "131-1",
-   "path": "131-1",
+   "path": "1/131-1",
    "id": "CRS 2009, 63",
    "eli": null,
    "title": "Reglement über die Urnenabstimmungen",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "131-2",
-   "path": "131-2",
+   "path": "1/131-2",
    "id": "CRS 2007, 225",
    "eli": null,
    "title": "Reglement über die Organisation und Geschäftsführung des Stimmbüros",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "131-3-transparenz-reglement-tr",
-   "path": "131-3-transparenz-reglement-tr",
+   "path": "1/131-3-transparenz-reglement-tr",
    "id": "CRS 2024-001",
    "eli": null,
    "title": "Reglement über die Offenlegung der Finanzierung von politischen Parteien und Kampagnen",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "131-31-transparenz-vollzugsreglement-vtr",
-   "path": "131-31-transparenz-vollzugsreglement-vtr",
+   "path": "1/131-31-transparenz-vollzugsreglement-vtr",
    "id": "CRS 2024-002",
    "eli": null,
    "title": "Vollzugsreglement zum Reglement über die Offenlegung der Finanzierung von politischen Parteien und Kampagnen",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "141-1",
-   "path": "141-1",
+   "path": "1/141-1",
    "id": "CRS 2007, 127",
    "eli": null,
    "title": "Partizipationsreglement",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "151-1",
-   "path": "151-1",
+   "path": "1/151-1",
    "id": null,
    "eli": null,
    "title": "Geschäftsreglement des Stadtparlaments",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "151-11",
-   "path": "151-11",
+   "path": "1/151-11",
    "id": "CRS 2020-008",
    "eli": null,
    "title": "Reglement über die Entschädigung der Mitglieder des Stadtparlaments",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "161-1",
-   "path": "161-1",
+   "path": "1/161-1",
    "id": null,
    "eli": null,
    "title": "Reglement über die Ombudsperson",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "173-1-geschr",
-   "path": "173-1-geschr",
+   "path": "1/173-1-geschr",
    "id": null,
    "eli": null,
    "title": "Geschäftsreglement des Stadtrats",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "173-4",
-   "path": "173-4",
+   "path": "1/173-4",
    "id": null,
    "eli": null,
    "title": "Reglement über die Besoldung der Mitglieder des Stadtrates",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "181-1",
-   "path": "181-1",
+   "path": "1/181-1",
    "id": null,
    "eli": null,
    "title": "Vertrag betreffend die Zusammenarbeit im Kindes- und Erwachsenenschutz (KES)",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "181-2-odr",
-   "path": "181-2-odr",
+   "path": "1/181-2-odr",
    "id": null,
    "eli": null,
    "title": "Organisations- und Delegationsreglement",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "181-3",
-   "path": "181-3",
+   "path": "1/181-3",
    "id": null,
    "eli": null,
    "title": "Reglement über die Delegation von Kompetenzen auf dem Gebiet des Zivilrechts",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "181-5",
-   "path": "181-5",
+   "path": "1/181-5",
    "id": "CRS 2020-033",
    "eli": null,
    "title": "Reglement über die Entschädigung der Mitglieder von Verwaltungskommissionen",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "181-8",
-   "path": "181-8",
+   "path": "1/181-8",
    "id": null,
    "eli": null,
    "title": "Reglement über Benützung repräsentativer Säle und Flächen in Verwaltungsgebäuden",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "181-81",
-   "path": "181-81",
+   "path": "1/181-81",
    "id": "CRS 2016, 3",
    "eli": null,
    "title": "Gebührentarif für die Benützung repräsentativer Säle und Flächen in Verwaltungsgebäuden",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "183-1-rbsi",
-   "path": "183-1-rbsi",
+   "path": "1/183-1-rbsi",
    "id": null,
    "eli": null,
    "title": "Reglement über den Betrieb und die Sicherheit der städtischen Informatik",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "183-3-rdbi",
-   "path": "183-3-rdbi",
+   "path": "1/183-3-rdbi",
    "id": null,
    "eli": null,
    "title": "Reglement über die dienstliche Benutzung von Informatiksystemen",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "191-1-pr",
-   "path": "191-1-pr",
+   "path": "1/191-1-pr",
    "id": null,
    "eli": null,
    "title": "Personalreglement",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "191-7",
-   "path": "191-7",
+   "path": "1/191-7",
    "id": null,
    "eli": null,
    "title": "Reglement über den Fonds für Härtefälle",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "191-8",
-   "path": "191-8",
+   "path": "1/191-8",
    "id": null,
    "eli": null,
    "title": "Reglement über den Hilfsfonds der Stadtpolizei",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "191-11-vzp",
-   "path": "191-11-vzp",
+   "path": "1/191-11-vzp",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Personalreglement",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "191-112",
-   "path": "191-112",
+   "path": "1/191-112",
    "id": "CRS 2016, 75",
    "eli": null,
    "title": "Reglement über die Beförderung bei der Stadtpolizei St.Gallen sowie bei Feuerwehr und Zivilschutz St.Gallen",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "191-122-rwb",
-   "path": "191-122-rwb",
+   "path": "1/191-122-rwb",
    "id": null,
    "eli": null,
    "title": "Weiterbildungsreglement",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "191-123-rmg",
-   "path": "191-123-rmg",
+   "path": "1/191-123-rmg",
    "id": null,
    "eli": null,
    "title": "Reglement zum Mitarbeiterinnen- und Mitarbeitergespräch MAGplus",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "191-124",
-   "path": "191-124",
+   "path": "1/191-124",
    "id": null,
    "eli": null,
    "title": "Reglement für Arbeitsverhältnisse mit besonderer Arbeitszeit (RBA)",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "191-125",
-   "path": "191-125",
+   "path": "1/191-125",
    "id": null,
    "eli": null,
    "title": "Reglement für das Hauswartpersonal",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "191-126",
-   "path": "191-126",
+   "path": "1/191-126",
    "id": "CRS 2015, 33",
    "eli": null,
    "title": "Reglement über die Personalverbände und Personalausschüsse",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "191-127",
-   "path": "191-127",
+   "path": "1/191-127",
    "id": null,
    "eli": null,
    "title": "Reglement über den Schutz vor Diskriminierung, sexueller Belästigung und Mobbing am Arbeitsplatz",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "192-1",
-   "path": "192-1",
+   "path": "1/192-1",
    "id": "CRS 2007, 131",
    "eli": null,
    "title": "Reglement über die Anstellungsbedingungen der Schulleitungen",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "192-3",
-   "path": "192-3",
+   "path": "1/192-3",
    "id": null,
    "eli": null,
    "title": "Urlaubsreglement für Lehrpersonen",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "194-1-pensionskassenreglement-pkr",
-   "path": "194-1-pensionskassenreglement-pkr",
+   "path": "1/194-1-pensionskassenreglement-pkr",
    "id": null,
    "eli": null,
    "title": "Reglement über die Pensionskasse der Stadt St.Gallen",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "196-1",
-   "path": "196-1",
+   "path": "1/196-1",
    "id": null,
    "eli": null,
    "title": "Reglement über Lohnfortzahlung bei Nichtwiederwahl oder vorzeitigem Rücktritt von Mitgliedern des Stadtrats und von durch das Stadtparlament gewählten Angestellten",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "211-1-schulordnung",
-   "path": "211-1-schulordnung",
+   "path": "2/211-1-schulordnung",
    "id": null,
    "eli": null,
    "title": "Reglement über die städtischen Schulen",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "211-13-zure-schule",
-   "path": "211-13-zure-schule",
+   "path": "2/211-13-zure-schule",
    "id": "CRS 2017, 45",
    "eli": null,
    "title": "Reglement über die Zuständigkeit der Verwaltung im Bereich der Schule",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "211-14",
-   "path": "211-14",
+   "path": "2/211-14",
    "id": null,
    "eli": null,
    "title": "Reglement über die Talentschule",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "211-33",
-   "path": "211-33",
+   "path": "2/211-33",
    "id": null,
    "eli": null,
    "title": "Urlaubsreglement für Schülerinnen und Schüler",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "211-41",
-   "path": "211-41",
+   "path": "2/211-41",
    "id": null,
    "eli": null,
    "title": "Reglement über die besonderen Unterrichtswochen",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "211-51",
-   "path": "211-51",
+   "path": "2/211-51",
    "id": null,
    "eli": null,
    "title": "Reglement über die Schulgelder an Kindergärten, Volksschulen und an der Musikschule",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "211-73",
-   "path": "211-73",
+   "path": "2/211-73",
    "id": null,
    "eli": null,
    "title": "Reglement über den Schulfürsorgefonds",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "211-74",
-   "path": "211-74",
+   "path": "2/211-74",
    "id": null,
    "eli": null,
    "title": "Reglement über den Fonds für Ferienheime, Ferienlager und Ferienreisen",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "211-75",
-   "path": "211-75",
+   "path": "2/211-75",
    "id": null,
    "eli": null,
    "title": "Reglement über den Ernst Schnering-Graf Fonds",
@@ -1073,7 +1073,7 @@
   },
   {
    "slug": "211-511",
-   "path": "211-511",
+   "path": "2/211-511",
    "id": "CRS 2018, 9",
    "eli": null,
    "title": "Gebührentarif für den Besuch der städtischen Volksschule und der Musikschule",
@@ -1094,7 +1094,7 @@
   },
   {
    "slug": "216-1",
-   "path": "216-1",
+   "path": "2/216-1",
    "id": "CRS 2014, 71",
    "eli": null,
    "title": "Reglement über die Tagesbetreuung",
@@ -1115,7 +1115,7 @@
   },
   {
    "slug": "216-3",
-   "path": "216-3",
+   "path": "2/216-3",
    "id": null,
    "eli": null,
    "title": "Reglement über die Musikschule",
@@ -1136,7 +1136,7 @@
   },
   {
    "slug": "216-5",
-   "path": "216-5",
+   "path": "2/216-5",
    "id": null,
    "eli": null,
    "title": "Reglement über die Kurse für freiwillige Handarbeit",
@@ -1157,7 +1157,7 @@
   },
   {
    "slug": "216-6",
-   "path": "216-6",
+   "path": "2/216-6",
    "id": "CRS 2017, 75",
    "eli": null,
    "title": "Reglement über die Kinder- und Jugendzahnklinik",
@@ -1178,7 +1178,7 @@
   },
   {
    "slug": "216-11",
-   "path": "216-11",
+   "path": "2/216-11",
    "id": "CRS 2014, 75",
    "eli": null,
    "title": "Tarifreglement Tagesbetreuung",
@@ -1199,7 +1199,7 @@
   },
   {
    "slug": "216-51",
-   "path": "216-51",
+   "path": "2/216-51",
    "id": "CRS 2023-015",
    "eli": null,
    "title": "Gebührentarif für die Freizeitangebote für Kinder und Jugendliche",
@@ -1220,7 +1220,7 @@
   },
   {
    "slug": "218-11",
-   "path": "218-11",
+   "path": "2/218-11",
    "id": null,
    "eli": null,
    "title": "Tarifreglement für die SpiKi-Spielgruppen",
@@ -1241,7 +1241,7 @@
   },
   {
    "slug": "218-12",
-   "path": "218-12",
+   "path": "2/218-12",
    "id": "CRS CRS 2019, 17",
    "eli": null,
    "title": "Tarifreglement für Kindertagesstätten mit städtisch subventionierten Betreuungsplätzen",
@@ -1262,7 +1262,7 @@
   },
   {
    "slug": "231-1",
-   "path": "231-1",
+   "path": "2/231-1",
    "id": null,
    "eli": null,
    "title": "Reglement über die Benützung der Stadtbibliothek",
@@ -1283,7 +1283,7 @@
   },
   {
    "slug": "231-11",
-   "path": "231-11",
+   "path": "2/231-11",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für die Benützung der Stadtbibliothek Katharinen",
@@ -1304,7 +1304,7 @@
   },
   {
    "slug": "251-1",
-   "path": "251-1",
+   "path": "2/251-1",
    "id": "CRS 1995, 215",
    "eli": null,
    "title": "Reglement über die Verleihung des Kulturpreises und des Anerkennungspreises sowie die Ausrichtung von Förderpreisen für kulturelles Schaffen",
@@ -1325,7 +1325,7 @@
   },
   {
    "slug": "251-2",
-   "path": "251-2",
+   "path": "2/251-2",
    "id": "CRS 2023-023",
    "eli": null,
    "title": "Reglement über die Kommission für Kulturförderung",
@@ -1346,7 +1346,7 @@
   },
   {
    "slug": "251-3",
-   "path": "251-3",
+   "path": "2/251-3",
    "id": null,
    "eli": null,
    "title": "Reglement für die Benützung des Zentrums \"Reithalle\"",
@@ -1367,7 +1367,7 @@
   },
   {
    "slug": "251-4",
-   "path": "251-4",
+   "path": "2/251-4",
    "id": "CRS 2023-024",
    "eli": null,
    "title": "Reglement über die Kommission Kunst und Raum",
@@ -1388,7 +1388,7 @@
   },
   {
    "slug": "251-5",
-   "path": "251-5",
+   "path": "2/251-5",
    "id": null,
    "eli": null,
    "title": "Reglement über die Ausrichtung von Beiträgen an kulturelle Aktivitäten",
@@ -1409,7 +1409,7 @@
   },
   {
    "slug": "251-6",
-   "path": "251-6",
+   "path": "2/251-6",
    "id": null,
    "eli": null,
    "title": "Reglement über den Kulturfonds",
@@ -1430,7 +1430,7 @@
   },
   {
    "slug": "251-8",
-   "path": "251-8",
+   "path": "2/251-8",
    "id": "CRS 2011, 57",
    "eli": null,
    "title": "Reglement über Beiträge an die Kosten der Benutzung des Areals der Olma Messen St.Gallen durch nicht-kommerzielle Veranstaltende",
@@ -1451,7 +1451,7 @@
   },
   {
    "slug": "251-81",
-   "path": "251-81",
+   "path": "2/251-81",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Reglement über Beiträge an die Kosten der Benutzung des Areals der Olma Messen St.Gallen durch nicht-kommerzielle Veranstaltende",
@@ -1472,7 +1472,7 @@
   },
   {
    "slug": "271-1",
-   "path": "271-1",
+   "path": "2/271-1",
    "id": "CRS 2020-019",
    "eli": null,
    "title": "Reglement über die Nutzung der Schul-, Sport- und Freizeitanlagen",
@@ -1493,7 +1493,7 @@
   },
   {
    "slug": "271-11-vzr-anlagen",
-   "path": "271-11-vzr-anlagen",
+   "path": "2/271-11-vzr-anlagen",
    "id": "CRS 2023-013",
    "eli": null,
    "title": "Vollzugsreglement zum Reglement über die Nutzung der Schul-, Sport- und Freizeitanlagen",
@@ -1514,7 +1514,7 @@
   },
   {
    "slug": "271-111",
-   "path": "271-111",
+   "path": "2/271-111",
    "id": "CRS 2023-014",
    "eli": null,
    "title": "Gebührentarif für die Nutzung der Schul-, Sport- und Freizeitanlagen",
@@ -1535,7 +1535,7 @@
   },
   {
    "slug": "321-2-sono-fonds",
-   "path": "321-2-sono-fonds",
+   "path": "3/321-2-sono-fonds",
    "id": "CRS 2022-002",
    "eli": null,
    "title": "Reglement über den Fonds zur Förderung der Arbeitsintegration",
@@ -1556,7 +1556,7 @@
   },
   {
    "slug": "321-5",
-   "path": "321-5",
+   "path": "3/321-5",
    "id": "CRS 2016, 73",
    "eli": null,
    "title": "Reglement über die städtischen Leistungen zu Gunsten von Einrichtungen zur Betreuung und Pflege von Betagten",
@@ -1577,7 +1577,7 @@
   },
   {
    "slug": "321-9",
-   "path": "321-9",
+   "path": "3/321-9",
    "id": "CRS 1998, 31",
    "eli": null,
    "title": "Reglement für die sozialen Einrichtungen der Stadt St.Gallen",
@@ -1598,7 +1598,7 @@
   },
   {
    "slug": "321-11",
-   "path": "321-11",
+   "path": "3/321-11",
    "id": null,
    "eli": null,
    "title": "Reglement über den Billwiller-Haltmeyer-Fonds",
@@ -1619,7 +1619,7 @@
   },
   {
    "slug": "321-12",
-   "path": "321-12",
+   "path": "3/321-12",
    "id": null,
    "eli": null,
    "title": "Reglement über den Härtsch-Eberli-Fonds",
@@ -1640,7 +1640,7 @@
   },
   {
    "slug": "321-13",
-   "path": "321-13",
+   "path": "3/321-13",
    "id": null,
    "eli": null,
    "title": "Reglement über den kindes- und erwachsenenschutzrechtlichen Fonds der Stadt St.Gallen",
@@ -1661,7 +1661,7 @@
   },
   {
    "slug": "321-14",
-   "path": "321-14",
+   "path": "3/321-14",
    "id": null,
    "eli": null,
    "title": "Reglement über den Fels'schen Stipendienfonds",
@@ -1682,7 +1682,7 @@
   },
   {
    "slug": "321-15",
-   "path": "321-15",
+   "path": "3/321-15",
    "id": null,
    "eli": null,
    "title": "Reglement über den Stadelmann-Fonds",
@@ -1703,7 +1703,7 @@
   },
   {
    "slug": "321-16",
-   "path": "321-16",
+   "path": "3/321-16",
    "id": null,
    "eli": null,
    "title": "Reglement über den Thomann-Bittel-Fonds",
@@ -1724,7 +1724,7 @@
   },
   {
    "slug": "321-17",
-   "path": "321-17",
+   "path": "3/321-17",
    "id": null,
    "eli": null,
    "title": "Reglement über den Dr. Seel-Fonds",
@@ -1745,7 +1745,7 @@
   },
   {
    "slug": "321-18",
-   "path": "321-18",
+   "path": "3/321-18",
    "id": null,
    "eli": null,
    "title": "Reglement über den Simon Rothschild-Fonds",
@@ -1766,7 +1766,7 @@
   },
   {
    "slug": "321-19",
-   "path": "321-19",
+   "path": "3/321-19",
    "id": null,
    "eli": null,
    "title": "Reglement über den Lilly Moll-Fonds",
@@ -1787,7 +1787,7 @@
   },
   {
    "slug": "321-93-benutzungsreglement-ufo-bwg",
-   "path": "321-93-benutzungsreglement-ufo-bwg",
+   "path": "3/321-93-benutzungsreglement-ufo-bwg",
    "id": "CRS 1999, 53",
    "eli": null,
    "title": "Reglement für die Benutzung der Unterkunft für Obdachlose (UFO) und des Betreuten Wohnens Grünhalde (BWG)",
@@ -1808,7 +1808,7 @@
   },
   {
    "slug": "321-931-gebuhrentarif-ufo-bwg",
-   "path": "321-931-gebuhrentarif-ufo-bwg",
+   "path": "3/321-931-gebuhrentarif-ufo-bwg",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für die Benutzung der Unterkunft für Obdachlose (UFO) und des Betreuten Wohnens Grünhalde (BWG)",
@@ -1829,7 +1829,7 @@
   },
   {
    "slug": "331-1",
-   "path": "331-1",
+   "path": "3/331-1",
    "id": null,
    "eli": null,
    "title": "Reglement zur Förderung gesellschaftsrelevanter Projekte und Veranstaltungen",
@@ -1850,7 +1850,7 @@
   },
   {
    "slug": "411-1",
-   "path": "411-1",
+   "path": "4/411-1",
    "id": null,
    "eli": null,
    "title": "Vereinbarung über die Zusammenarbeit im Bereich Bevölkerungsschutz",
@@ -1871,7 +1871,7 @@
   },
   {
    "slug": "412-1",
-   "path": "412-1",
+   "path": "4/412-1",
    "id": "CRS 2015, 53",
    "eli": null,
    "title": "Vereinbarung über die Erfüllung polizeilicher Aufgaben auf dem Gebiet der Stadt St.Gallen",
@@ -1892,7 +1892,7 @@
   },
   {
    "slug": "412-2",
-   "path": "412-2",
+   "path": "4/412-2",
    "id": null,
    "eli": null,
    "title": "Organisations- und Dienstreglement der Stadtpolizei",
@@ -1913,7 +1913,7 @@
   },
   {
    "slug": "412-4",
-   "path": "412-4",
+   "path": "4/412-4",
    "id": "CRS 2007, 213",
    "eli": null,
    "title": "Reglement über die Videoüberwachung auf öffentlichem Grund",
@@ -1934,7 +1934,7 @@
   },
   {
    "slug": "412-5",
-   "path": "412-5",
+   "path": "4/412-5",
    "id": null,
    "eli": null,
    "title": "Reglement über die Videoüberwachung im Umfeld der Arena St.Gallen",
@@ -1955,7 +1955,7 @@
   },
   {
    "slug": "412-6",
-   "path": "412-6",
+   "path": "4/412-6",
    "id": "CRS 2016, 51",
    "eli": null,
    "title": "Reglement über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -1976,7 +1976,7 @@
   },
   {
    "slug": "412-7",
-   "path": "412-7",
+   "path": "4/412-7",
    "id": null,
    "eli": null,
    "title": "Reglement betreffend die Übermittlung von Gefahrenmeldungen an die Alarmempfangsanlage der Stadtpolizei",
@@ -1997,7 +1997,7 @@
   },
   {
    "slug": "412-8",
-   "path": "412-8",
+   "path": "4/412-8",
    "id": null,
    "eli": null,
    "title": "Reglement über Fundsachen",
@@ -2018,7 +2018,7 @@
   },
   {
    "slug": "412-9",
-   "path": "412-9",
+   "path": "4/412-9",
    "id": null,
    "eli": null,
    "title": "Hundereglement",
@@ -2039,7 +2039,7 @@
   },
   {
    "slug": "412-11",
-   "path": "412-11",
+   "path": "4/412-11",
    "id": null,
    "eli": null,
    "title": "Polizeireglement",
@@ -2060,7 +2060,7 @@
   },
   {
    "slug": "412-51",
-   "path": "412-51",
+   "path": "4/412-51",
    "id": "CRS 2017, 57",
    "eli": null,
    "title": "Reglement über die Videoüberwachung der Parkgaragen Kreuzbleiche und Rathaus",
@@ -2081,7 +2081,7 @@
   },
   {
    "slug": "412-111",
-   "path": "412-111",
+   "path": "4/412-111",
    "id": "CRS 2014, 101",
    "eli": null,
    "title": "Reglement über die Grundsätze der Erhebung von Gebühren durch die Stadtpolizei",
@@ -2102,7 +2102,7 @@
   },
   {
    "slug": "412-112",
-   "path": "412-112",
+   "path": "4/412-112",
    "id": null,
    "eli": null,
    "title": "Gebührentarif der Stadtpolizei",
@@ -2123,7 +2123,7 @@
   },
   {
    "slug": "414-1",
-   "path": "414-1",
+   "path": "4/414-1",
    "id": null,
    "eli": null,
    "title": "Feuerschutzreglement",
@@ -2144,7 +2144,7 @@
   },
   {
    "slug": "414-3",
-   "path": "414-3",
+   "path": "4/414-3",
    "id": null,
    "eli": null,
    "title": "Reglement über die Organisation von Feuerwehr und Zivilschutz St.Gallen",
@@ -2165,7 +2165,7 @@
   },
   {
    "slug": "414-41",
-   "path": "414-41",
+   "path": "4/414-41",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für Feuerwehr und Zivilschutz",
@@ -2186,7 +2186,7 @@
   },
   {
    "slug": "415-1",
-   "path": "415-1",
+   "path": "4/415-1",
    "id": null,
    "eli": null,
    "title": "Friedhofreglement",
@@ -2207,7 +2207,7 @@
   },
   {
    "slug": "415-11",
-   "path": "415-11",
+   "path": "4/415-11",
    "id": null,
    "eli": null,
    "title": "Reglement über das Bestattungs- und Friedhofwesen",
@@ -2228,7 +2228,7 @@
   },
   {
    "slug": "415-111",
-   "path": "415-111",
+   "path": "4/415-111",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für das Bestattungs- und Friedhofwesen",
@@ -2249,7 +2249,7 @@
   },
   {
    "slug": "416-3",
-   "path": "416-3",
+   "path": "4/416-3",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für Dienstleistungen der Bevölkerungsdienste",
@@ -2270,7 +2270,7 @@
   },
   {
    "slug": "511-1",
-   "path": "511-1",
+   "path": "5/511-1",
    "id": null,
    "eli": null,
    "title": "Stadtwerkereglement",
@@ -2291,7 +2291,7 @@
   },
   {
    "slug": "511-2",
-   "path": "511-2",
+   "path": "5/511-2",
    "id": null,
    "eli": null,
    "title": "Energiereglement",
@@ -2312,7 +2312,7 @@
   },
   {
    "slug": "511-11",
-   "path": "511-11",
+   "path": "5/511-11",
    "id": null,
    "eli": null,
    "title": "Organisationsreglement der Stadtwerke",
@@ -2333,7 +2333,7 @@
   },
   {
    "slug": "511-12",
-   "path": "511-12",
+   "path": "5/511-12",
    "id": null,
    "eli": null,
    "title": "Versorgungsreglement der Stadtwerke",
@@ -2354,7 +2354,7 @@
   },
   {
    "slug": "511-21",
-   "path": "511-21",
+   "path": "5/511-21",
    "id": null,
    "eli": null,
    "title": "Energiefondsreglement",
@@ -2375,7 +2375,7 @@
   },
   {
    "slug": "512-1",
-   "path": "512-1",
+   "path": "5/512-1",
    "id": null,
    "eli": null,
    "title": "Allgemeiner Gebührentarif der Stadtwerke",
@@ -2396,7 +2396,7 @@
   },
   {
    "slug": "512-3",
-   "path": "512-3",
+   "path": "5/512-3",
    "id": null,
    "eli": null,
    "title": "Gebührentarif der Elektrizitätsversorgung",
@@ -2417,7 +2417,7 @@
   },
   {
    "slug": "512-5",
-   "path": "512-5",
+   "path": "5/512-5",
    "id": null,
    "eli": null,
    "title": "Gebührentarif der Wasserversorgung",
@@ -2438,7 +2438,7 @@
   },
   {
    "slug": "512-7",
-   "path": "512-7",
+   "path": "5/512-7",
    "id": null,
    "eli": null,
    "title": "Gebührentarif der Gasversorgung",
@@ -2459,7 +2459,7 @@
   },
   {
    "slug": "512-9",
-   "path": "512-9",
+   "path": "5/512-9",
    "id": null,
    "eli": null,
    "title": "Gebührentarif der Wärmeversorgung für Fernwärme und Nahwärmeverbunde",
@@ -2480,7 +2480,7 @@
   },
   {
    "slug": "512-12",
-   "path": "512-12",
+   "path": "5/512-12",
    "id": null,
    "eli": null,
    "title": "Gebührentarif des Glasfasernetzes",
@@ -2501,7 +2501,7 @@
   },
   {
    "slug": "512-51",
-   "path": "512-51",
+   "path": "5/512-51",
    "id": null,
    "eli": null,
    "title": "Reglement über den Fonds Wasser-Rappen",
@@ -2522,7 +2522,7 @@
   },
   {
    "slug": "521-3",
-   "path": "521-3",
+   "path": "5/521-3",
    "id": null,
    "eli": null,
    "title": "Reglement über die Verkehrsbetriebe St.Gallen",
@@ -2543,7 +2543,7 @@
   },
   {
    "slug": "521-32",
-   "path": "521-32",
+   "path": "5/521-32",
    "id": null,
    "eli": null,
    "title": "Verbundtarif der Verkehrsbetriebe",
@@ -2564,7 +2564,7 @@
   },
   {
    "slug": "531-3",
-   "path": "531-3",
+   "path": "5/531-3",
    "id": null,
    "eli": null,
    "title": "Reglement über die nicht gewerbsmässigen Schlachtungen",
@@ -2585,7 +2585,7 @@
   },
   {
    "slug": "541-1",
-   "path": "541-1",
+   "path": "5/541-1",
    "id": null,
    "eli": null,
    "title": "Abfallreglement",
@@ -2606,7 +2606,7 @@
   },
   {
    "slug": "541-11",
-   "path": "541-11",
+   "path": "5/541-11",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Abfallreglement",
@@ -2627,7 +2627,7 @@
   },
   {
    "slug": "541-111",
-   "path": "541-111",
+   "path": "5/541-111",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für die Entsorgung von Siedlungsabfällen",
@@ -2648,7 +2648,7 @@
   },
   {
    "slug": "541-112",
-   "path": "541-112",
+   "path": "5/541-112",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für das Kehrichtheizkraftwerk",
@@ -2669,7 +2669,7 @@
   },
   {
    "slug": "542-1",
-   "path": "542-1",
+   "path": "5/542-1",
    "id": null,
    "eli": null,
    "title": "Reglement über den Fonds für ökologische Ausgleichsmassnahmen der Deponie Tüfentobel",
@@ -2690,7 +2690,7 @@
   },
   {
    "slug": "542-3",
-   "path": "542-3",
+   "path": "5/542-3",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für die Deponie",
@@ -2711,7 +2711,7 @@
   },
   {
    "slug": "542-11",
-   "path": "542-11",
+   "path": "5/542-11",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Reglement über den Fonds für ökologische Ausgleichsmassnahmen der Deponie Tüfentobel",
@@ -2732,7 +2732,7 @@
   },
   {
    "slug": "543-1",
-   "path": "543-1",
+   "path": "5/543-1",
    "id": null,
    "eli": null,
    "title": "Abwasserreglement",
@@ -2753,7 +2753,7 @@
   },
   {
    "slug": "543-11",
-   "path": "543-11",
+   "path": "5/543-11",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Abwasserreglement",
@@ -2774,7 +2774,7 @@
   },
   {
    "slug": "543-12",
-   "path": "543-12",
+   "path": "5/543-12",
    "id": null,
    "eli": null,
    "title": "Reglement über den Fonds zur Förderung von ökologischen Massnahmen zum Gewässerschutz (Schwammstadtfonds)",
@@ -2795,7 +2795,7 @@
   },
   {
    "slug": "543-111",
-   "path": "543-111",
+   "path": "5/543-111",
    "id": null,
    "eli": null,
    "title": "Gebührentarif zum Abwasserreglement",
@@ -2816,7 +2816,7 @@
   },
   {
    "slug": "621-1",
-   "path": "621-1",
+   "path": "6/621-1",
    "id": null,
    "eli": null,
    "title": "Reglement über Ruhetag und Ladenöffnung",
@@ -2837,7 +2837,7 @@
   },
   {
    "slug": "621-11",
-   "path": "621-11",
+   "path": "6/621-11",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Reglement über Ruhetag und Ladenöffnung",
@@ -2858,7 +2858,7 @@
   },
   {
    "slug": "622-1",
-   "path": "622-1",
+   "path": "6/622-1",
    "id": null,
    "eli": null,
    "title": "Gastwirtschaftsreglement",
@@ -2879,7 +2879,7 @@
   },
   {
    "slug": "623-1",
-   "path": "623-1",
+   "path": "6/623-1",
    "id": null,
    "eli": null,
    "title": "Marktreglement",
@@ -2900,7 +2900,7 @@
   },
   {
    "slug": "623-11",
-   "path": "623-11",
+   "path": "6/623-11",
    "id": null,
    "eli": null,
    "title": "Markttarif",
@@ -2921,7 +2921,7 @@
   },
   {
    "slug": "624-1",
-   "path": "624-1",
+   "path": "6/624-1",
    "id": null,
    "eli": null,
    "title": "Gasttaxenreglement",
@@ -2942,7 +2942,7 @@
   },
   {
    "slug": "624-11",
-   "path": "624-11",
+   "path": "6/624-11",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Gasttaxenreglement",
@@ -2963,7 +2963,7 @@
   },
   {
    "slug": "711-3",
-   "path": "711-3",
+   "path": "7/711-3",
    "id": null,
    "eli": null,
    "title": "Reglement für eine nachhaltige Verkehrsentwicklung",
@@ -2984,7 +2984,7 @@
   },
   {
    "slug": "711-7",
-   "path": "711-7",
+   "path": "7/711-7",
    "id": null,
    "eli": null,
    "title": "Reglement über Ausnahmebewilligungen im Strassenverkehr",
@@ -3005,7 +3005,7 @@
   },
   {
    "slug": "711-71",
-   "path": "711-71",
+   "path": "7/711-71",
    "id": null,
    "eli": null,
    "title": "Gebührentarif über Ausnahmebewilligungen im Strassenverkehr",
@@ -3026,7 +3026,7 @@
   },
   {
    "slug": "712-1",
-   "path": "712-1",
+   "path": "7/712-1",
    "id": null,
    "eli": null,
    "title": "Reglement über das Parkieren auf Liegenschaften des Verwaltungsvermögens",
@@ -3047,7 +3047,7 @@
   },
   {
    "slug": "712-2",
-   "path": "712-2",
+   "path": "7/712-2",
    "id": null,
    "eli": null,
    "title": "Reglement über das Parkieren auf öffentlichem Grund",
@@ -3068,7 +3068,7 @@
   },
   {
    "slug": "712-21",
-   "path": "712-21",
+   "path": "7/712-21",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Parkierreglement",
@@ -3089,7 +3089,7 @@
   },
   {
    "slug": "712-22",
-   "path": "712-22",
+   "path": "7/712-22",
    "id": null,
    "eli": null,
    "title": "Parkiergebührentarif",
@@ -3110,7 +3110,7 @@
   },
   {
    "slug": "713-1",
-   "path": "713-1",
+   "path": "7/713-1",
    "id": null,
    "eli": null,
    "title": "Reglement über die Personenbeförderung",
@@ -3131,7 +3131,7 @@
   },
   {
    "slug": "713-11",
-   "path": "713-11",
+   "path": "7/713-11",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Reglement über die Personenbeförderung",
@@ -3152,7 +3152,7 @@
   },
   {
    "slug": "713-112",
-   "path": "713-112",
+   "path": "7/713-112",
    "id": null,
    "eli": null,
    "title": "Gebührentarif betreffend das Reglement über die Personenbeförderung",
@@ -3173,7 +3173,7 @@
   },
   {
    "slug": "731-1",
-   "path": "731-1",
+   "path": "7/731-1",
    "id": null,
    "eli": null,
    "title": "Bauordnung",
@@ -3194,7 +3194,7 @@
   },
   {
    "slug": "731-2",
-   "path": "731-2",
+   "path": "7/731-2",
    "id": null,
    "eli": null,
    "title": "Reklamereglement",
@@ -3215,7 +3215,7 @@
   },
   {
    "slug": "731-3",
-   "path": "731-3",
+   "path": "7/731-3",
    "id": null,
    "eli": null,
    "title": "Reglement über die Finanzierung der Altstadt-, Ortsbild- und Denkmalpflege",
@@ -3236,7 +3236,7 @@
   },
   {
    "slug": "731-4",
-   "path": "731-4",
+   "path": "7/731-4",
    "id": null,
    "eli": null,
    "title": "Planungsreglement",
@@ -3257,7 +3257,7 @@
   },
   {
    "slug": "731-8",
-   "path": "731-8",
+   "path": "7/731-8",
    "id": null,
    "eli": null,
    "title": "Sonderbauvorschriften / Schutzverordnungen / Strassenplan",
@@ -3278,7 +3278,7 @@
   },
   {
    "slug": "731-9",
-   "path": "731-9",
+   "path": "7/731-9",
    "id": null,
    "eli": null,
    "title": "Zonenplan",
@@ -3299,7 +3299,7 @@
   },
   {
    "slug": "731-11",
-   "path": "731-11",
+   "path": "7/731-11",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zur Bauordnung und zum Reklamereglement",
@@ -3320,7 +3320,7 @@
   },
   {
    "slug": "731-12",
-   "path": "731-12",
+   "path": "7/731-12",
    "id": null,
    "eli": null,
    "title": "Reglement über den Sachverständigenrat für Städtebau und Architektur",
@@ -3341,7 +3341,7 @@
   },
   {
    "slug": "731-91",
-   "path": "731-91",
+   "path": "7/731-91",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zur Schutzverordnung Dreilinden / Notkersegg",
@@ -3362,7 +3362,7 @@
   },
   {
    "slug": "731-112",
-   "path": "731-112",
+   "path": "7/731-112",
    "id": null,
    "eli": null,
    "title": "Gebührentarif des Amtes für Baubewilligungen",
@@ -3383,7 +3383,7 @@
   },
   {
    "slug": "733-1",
-   "path": "733-1",
+   "path": "7/733-1",
    "id": null,
    "eli": null,
    "title": "Reglement zu den Massnahmen zur Förderung des Wohnungsbaues und der Wohnungserneuerung",
@@ -3404,7 +3404,7 @@
   },
   {
    "slug": "733-3",
-   "path": "733-3",
+   "path": "7/733-3",
    "id": null,
    "eli": null,
    "title": "Reglement zur Förderung des gemeinnützigen Wohnungsbaus",
@@ -3425,7 +3425,7 @@
   },
   {
    "slug": "733-5",
-   "path": "733-5",
+   "path": "7/733-5",
    "id": null,
    "eli": null,
    "title": "Reglement zur Volksinitiative zur Erhaltung preisgünstiger Wohnungen",
@@ -3446,7 +3446,7 @@
   },
   {
    "slug": "733-6",
-   "path": "733-6",
+   "path": "7/733-6",
    "id": null,
    "eli": null,
    "title": "Reglement über die Mietzinsverbilligung in der Siedlung Remishueb",
@@ -3467,7 +3467,7 @@
   },
   {
    "slug": "742-2",
-   "path": "742-2",
+   "path": "7/742-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die Benennung von Verkehrsanlagen und die Gebäudeadressierung",
@@ -3488,7 +3488,7 @@
   },
   {
    "slug": "751-1",
-   "path": "751-1",
+   "path": "7/751-1",
    "id": null,
    "eli": null,
    "title": "Immissionsschutzreglement",
@@ -3509,7 +3509,7 @@
   },
   {
    "slug": "751-2",
-   "path": "751-2",
+   "path": "7/751-2",
    "id": null,
    "eli": null,
    "title": "Reglement für ein gesundes Stadtklima",
@@ -3530,7 +3530,7 @@
   },
   {
    "slug": "751-11",
-   "path": "751-11",
+   "path": "7/751-11",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Immissionsschutzreglement",
@@ -3551,7 +3551,7 @@
   },
   {
    "slug": "751-15",
-   "path": "751-15",
+   "path": "7/751-15",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für die Feuerungskontrolle",
@@ -3572,7 +3572,7 @@
   },
   {
    "slug": "811-2",
-   "path": "811-2",
+   "path": "8/811-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die Finanzkontrolle",
@@ -3593,7 +3593,7 @@
   },
   {
    "slug": "811-5",
-   "path": "811-5",
+   "path": "8/811-5",
    "id": null,
    "eli": null,
    "title": "Reglement über die Reserve Werterhalt Finanzvermögen",
@@ -3614,7 +3614,7 @@
   },
   {
    "slug": "913-1",
-   "path": "913-1",
+   "path": "9/913-1",
    "id": null,
    "eli": null,
    "title": "Reglement über die Kosten der Nachführung der amtlichen Vermessung",
@@ -3635,7 +3635,7 @@
   },
   {
    "slug": "920-2",
-   "path": "920-2",
+   "path": "9/920-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die Zuständigkeit bei der Erhebung von Ordnungsbussen",
@@ -3656,7 +3656,7 @@
   },
   {
    "slug": "930-2",
-   "path": "930-2",
+   "path": "9/930-2",
    "id": null,
    "eli": null,
    "title": "Reglement über den Weiterzug von Verfügungen und Entscheiden unterer Instanzen",
@@ -3677,7 +3677,7 @@
   },
   {
    "slug": "414-1-2",
-   "path": "414-1-2",
+   "path": "4/414-1-2",
    "id": "CRS 2011, 61",
    "eli": null,
    "title": "Feuerschutzreglement",
@@ -3698,7 +3698,7 @@
   },
   {
    "slug": "414-3-2",
-   "path": "414-3-2",
+   "path": "4/414-3-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die Organisation von Feuerwehr und Zivilschutz St.Gallen",
@@ -3719,7 +3719,7 @@
   },
   {
    "slug": "414-41-2",
-   "path": "414-41-2",
+   "path": "4/414-41-2",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für Feuerwehr und Zivilschutz",
@@ -3740,7 +3740,7 @@
   },
   {
    "slug": "415-1-2",
-   "path": "415-1-2",
+   "path": "4/415-1-2",
    "id": null,
    "eli": null,
    "title": "Friedhofreglement",
@@ -3761,7 +3761,7 @@
   },
   {
    "slug": "415-11-2",
-   "path": "415-11-2",
+   "path": "4/415-11-2",
    "id": null,
    "eli": null,
    "title": "Reglement über das Bestattungs- und Friedhofwesen",
@@ -3782,7 +3782,7 @@
   },
   {
    "slug": "415-111-2",
-   "path": "415-111-2",
+   "path": "4/415-111-2",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für das Bestattungs- und Friedhofwesen",
@@ -3803,7 +3803,7 @@
   },
   {
    "slug": "416-3-2",
-   "path": "416-3-2",
+   "path": "4/416-3-2",
    "id": "CRS 2018, 33",
    "eli": null,
    "title": "Gebührentarif für Dienstleistungen der Bevölkerungsdienste",
@@ -3824,7 +3824,7 @@
   },
   {
    "slug": "511-1-swr",
-   "path": "511-1-swr",
+   "path": "5/511-1-swr",
    "id": null,
    "eli": null,
    "title": "Stadtwerkereglement",
@@ -3845,7 +3845,7 @@
   },
   {
    "slug": "511-2-enr",
-   "path": "511-2-enr",
+   "path": "5/511-2-enr",
    "id": "CRS 2014, 81",
    "eli": null,
    "title": "Energiereglement",
@@ -3866,7 +3866,7 @@
   },
   {
    "slug": "511-11-swo",
-   "path": "511-11-swo",
+   "path": "5/511-11-swo",
    "id": null,
    "eli": null,
    "title": "Organisationsreglement der Stadtwerke",
@@ -3887,7 +3887,7 @@
   },
   {
    "slug": "511-12-swv",
-   "path": "511-12-swv",
+   "path": "5/511-12-swv",
    "id": null,
    "eli": null,
    "title": "Versorgungsreglement der Stadtwerke",
@@ -3908,7 +3908,7 @@
   },
   {
    "slug": "511-21-enfr",
-   "path": "511-21-enfr",
+   "path": "5/511-21-enfr",
    "id": null,
    "eli": null,
    "title": "Energiefondsreglement",
@@ -3929,7 +3929,7 @@
   },
   {
    "slug": "512-1-swga",
-   "path": "512-1-swga",
+   "path": "5/512-1-swga",
    "id": "CRS 2015, 123",
    "eli": null,
    "title": "Allgemeiner Gebührentarif der Stadtwerke",
@@ -3950,7 +3950,7 @@
   },
   {
    "slug": "512-3-swge",
-   "path": "512-3-swge",
+   "path": "5/512-3-swge",
    "id": "CRS 2018, 19",
    "eli": null,
    "title": "Gebührentarif der Elektrizitätsversorgung",
@@ -3971,7 +3971,7 @@
   },
   {
    "slug": "512-5-swgw",
-   "path": "512-5-swgw",
+   "path": "5/512-5-swgw",
    "id": "CRS 2015, 131",
    "eli": null,
    "title": "Gebührentarif der Wasserversorgung",
@@ -3992,7 +3992,7 @@
   },
   {
    "slug": "512-7-swgg",
-   "path": "512-7-swgg",
+   "path": "5/512-7-swgg",
    "id": "CRS 2018, 27",
    "eli": null,
    "title": "Gebührentarif der Gasversorgung",
@@ -4013,7 +4013,7 @@
   },
   {
    "slug": "512-9-swgf",
-   "path": "512-9-swgf",
+   "path": "5/512-9-swgf",
    "id": "CRS 2015, 137",
    "eli": null,
    "title": "Gebührentarif der Wärmeversorgung für Fernwärme und Nahwärmeverbunde",
@@ -4034,7 +4034,7 @@
   },
   {
    "slug": "512-12-swgt",
-   "path": "512-12-swgt",
+   "path": "5/512-12-swgt",
    "id": "CRS 2024-043",
    "eli": null,
    "title": "Gebührentarif des Glasfasernetzes",
@@ -4055,7 +4055,7 @@
   },
   {
    "slug": "512-51-fwr",
-   "path": "512-51-fwr",
+   "path": "5/512-51-fwr",
    "id": "CRS 2019-030",
    "eli": null,
    "title": "Reglement über den Fonds Wasser-Rappen",
@@ -4076,7 +4076,7 @@
   },
   {
    "slug": "521-3-2",
-   "path": "521-3-2",
+   "path": "5/521-3-2",
    "id": "CRS 2009, 115",
    "eli": null,
    "title": "Reglement über die Verkehrsbetriebe St.Gallen",
@@ -4097,7 +4097,7 @@
   },
   {
    "slug": "521-32-2",
-   "path": "521-32-2",
+   "path": "5/521-32-2",
    "id": "CRS 2014, 119",
    "eli": null,
    "title": "Verbundtarif der Verkehrsbetriebe",
@@ -4118,7 +4118,7 @@
   },
   {
    "slug": "531-3-2",
-   "path": "531-3-2",
+   "path": "5/531-3-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die nicht gewerbsmässigen Schlachtungen",
@@ -4139,7 +4139,7 @@
   },
   {
    "slug": "541-1-abfr",
-   "path": "541-1-abfr",
+   "path": "5/541-1-abfr",
    "id": null,
    "eli": null,
    "title": "Abfallreglement",
@@ -4160,7 +4160,7 @@
   },
   {
    "slug": "541-11-abfv",
-   "path": "541-11-abfv",
+   "path": "5/541-11-abfv",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Abfallreglement",
@@ -4181,7 +4181,7 @@
   },
   {
    "slug": "541-111-2",
-   "path": "541-111-2",
+   "path": "5/541-111-2",
    "id": "CRS cRS 2016, 87",
    "eli": null,
    "title": "Gebührentarif für die Entsorgung von Siedlungsabfällen",
@@ -4202,7 +4202,7 @@
   },
   {
    "slug": "541-112-khkt",
-   "path": "541-112-khkt",
+   "path": "5/541-112-khkt",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für das Kehrichtheizkraftwerk",
@@ -4223,7 +4223,7 @@
   },
   {
    "slug": "542-1-2",
-   "path": "542-1-2",
+   "path": "5/542-1-2",
    "id": null,
    "eli": null,
    "title": "Reglement über den Fonds für ökologische Ausgleichsmassnahmen der Deponie Tüfentobel",
@@ -4244,7 +4244,7 @@
   },
   {
    "slug": "542-3-dt",
-   "path": "542-3-dt",
+   "path": "5/542-3-dt",
    "id": "CRS 2017, 95",
    "eli": null,
    "title": "Gebührentarif für die Deponie",
@@ -4265,7 +4265,7 @@
   },
   {
    "slug": "542-11-2",
-   "path": "542-11-2",
+   "path": "5/542-11-2",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Reglement über den Fonds für ökologische Ausgleichsmassnahmen der Deponie Tüfentobel",
@@ -4286,7 +4286,7 @@
   },
   {
    "slug": "543-1-2",
-   "path": "543-1-2",
+   "path": "5/543-1-2",
    "id": null,
    "eli": null,
    "title": "Abwasserreglement",
@@ -4307,7 +4307,7 @@
   },
   {
    "slug": "543-11-2",
-   "path": "543-11-2",
+   "path": "5/543-11-2",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Abwasserreglement",
@@ -4328,7 +4328,7 @@
   },
   {
    "slug": "543-12-fog",
-   "path": "543-12-fog",
+   "path": "5/543-12-fog",
    "id": "CRS 2022-005",
    "eli": null,
    "title": "Reglement über den Fonds zur Förderung von ökologischen Massnahmen zum Gewässerschutz (Schwammstadtfonds)",
@@ -4349,7 +4349,7 @@
   },
   {
    "slug": "543-111-awgt",
-   "path": "543-111-awgt",
+   "path": "5/543-111-awgt",
    "id": "CRS 2014, 35",
    "eli": null,
    "title": "Gebührentarif zum Abwasserreglement",
@@ -4370,7 +4370,7 @@
   },
   {
    "slug": "621-1-2",
-   "path": "621-1-2",
+   "path": "6/621-1-2",
    "id": "CRS 2005, 125",
    "eli": null,
    "title": "Reglement über Ruhetag und Ladenöffnung",
@@ -4391,7 +4391,7 @@
   },
   {
    "slug": "621-11-2",
-   "path": "621-11-2",
+   "path": "6/621-11-2",
    "id": "CRS 2020-013",
    "eli": null,
    "title": "Vollzugsreglement zum Reglement über Ruhetag und Ladenöffnung",
@@ -4412,7 +4412,7 @@
   },
   {
    "slug": "622-1-2",
-   "path": "622-1-2",
+   "path": "6/622-1-2",
    "id": "CRS 1996, 95",
    "eli": null,
    "title": "Gastwirtschaftsreglement",
@@ -4433,7 +4433,7 @@
   },
   {
    "slug": "623-1-2",
-   "path": "623-1-2",
+   "path": "6/623-1-2",
    "id": null,
    "eli": null,
    "title": "Marktreglement",
@@ -4454,7 +4454,7 @@
   },
   {
    "slug": "623-11-2",
-   "path": "623-11-2",
+   "path": "6/623-11-2",
    "id": "CRS 2014, 141",
    "eli": null,
    "title": "Markttarif",
@@ -4475,7 +4475,7 @@
   },
   {
    "slug": "624-1-2",
-   "path": "624-1-2",
+   "path": "6/624-1-2",
    "id": null,
    "eli": null,
    "title": "Gasttaxenreglement",
@@ -4496,7 +4496,7 @@
   },
   {
    "slug": "624-11-2",
-   "path": "624-11-2",
+   "path": "6/624-11-2",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Gasttaxenreglement",
@@ -4517,7 +4517,7 @@
   },
   {
    "slug": "711-3-2",
-   "path": "711-3-2",
+   "path": "7/711-3-2",
    "id": "CRS 2010, 39",
    "eli": null,
    "title": "Reglement für eine nachhaltige Verkehrsentwicklung",
@@ -4538,7 +4538,7 @@
   },
   {
    "slug": "711-7-2",
-   "path": "711-7-2",
+   "path": "7/711-7-2",
    "id": "CRS 2019, 29",
    "eli": null,
    "title": "Reglement über Ausnahmebewilligungen im Strassenverkehr",
@@ -4559,7 +4559,7 @@
   },
   {
    "slug": "711-71-2",
-   "path": "711-71-2",
+   "path": "7/711-71-2",
    "id": null,
    "eli": null,
    "title": "Gebührentarif über Ausnahmebewilligungen im Strassenverkehr",
@@ -4580,7 +4580,7 @@
   },
   {
    "slug": "712-1-plv",
-   "path": "712-1-plv",
+   "path": "7/712-1-plv",
    "id": "CRS 2021-002",
    "eli": null,
    "title": "Reglement über das Parkieren auf Liegenschaften des Verwaltungsvermögens",
@@ -4601,7 +4601,7 @@
   },
   {
    "slug": "712-2-parkierreglement",
-   "path": "712-2-parkierreglement",
+   "path": "7/712-2-parkierreglement",
    "id": null,
    "eli": null,
    "title": "Reglement über das Parkieren auf öffentlichem Grund",
@@ -4622,7 +4622,7 @@
   },
   {
    "slug": "712-21-2",
-   "path": "712-21-2",
+   "path": "7/712-21-2",
    "id": "CRS 2013, 89",
    "eli": null,
    "title": "Vollzugsreglement zum Parkierreglement",
@@ -4643,7 +4643,7 @@
   },
   {
    "slug": "712-22-2",
-   "path": "712-22-2",
+   "path": "7/712-22-2",
    "id": null,
    "eli": null,
    "title": "Parkiergebührentarif",
@@ -4664,7 +4664,7 @@
   },
   {
    "slug": "713-1-rpb",
-   "path": "713-1-rpb",
+   "path": "7/713-1-rpb",
    "id": null,
    "eli": null,
    "title": "Reglement über die Personenbeförderung",
@@ -4685,7 +4685,7 @@
   },
   {
    "slug": "713-11-vrpb",
-   "path": "713-11-vrpb",
+   "path": "7/713-11-vrpb",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Reglement über die Personenbeförderung",
@@ -4706,7 +4706,7 @@
   },
   {
    "slug": "713-112-2",
-   "path": "713-112-2",
+   "path": "7/713-112-2",
    "id": "CRS 2014, 95",
    "eli": null,
    "title": "Gebührentarif betreffend das Reglement über die Personenbeförderung",
@@ -4727,7 +4727,7 @@
   },
   {
    "slug": "731-1-2",
-   "path": "731-1-2",
+   "path": "7/731-1-2",
    "id": null,
    "eli": null,
    "title": "Bauordnung",
@@ -4748,7 +4748,7 @@
   },
   {
    "slug": "731-2-2",
-   "path": "731-2-2",
+   "path": "7/731-2-2",
    "id": "CRS 2006, 157",
    "eli": null,
    "title": "Reklamereglement",
@@ -4769,7 +4769,7 @@
   },
   {
    "slug": "731-3-2",
-   "path": "731-3-2",
+   "path": "7/731-3-2",
    "id": "CRS VOS 10, 382",
    "eli": null,
    "title": "Reglement über die Finanzierung der Altstadt-, Ortsbild- und Denkmalpflege",
@@ -4790,7 +4790,7 @@
   },
   {
    "slug": "731-4-2",
-   "path": "731-4-2",
+   "path": "7/731-4-2",
    "id": null,
    "eli": null,
    "title": "Planungsreglement",
@@ -4811,7 +4811,7 @@
   },
   {
    "slug": "731-11-2",
-   "path": "731-11-2",
+   "path": "7/731-11-2",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zur Bauordnung und zum Reklamereglement",
@@ -4832,7 +4832,7 @@
   },
   {
    "slug": "731-12-2",
-   "path": "731-12-2",
+   "path": "7/731-12-2",
    "id": null,
    "eli": null,
    "title": "Reglement über den Sachverständigenrat für Städtebau und Architektur",
@@ -4853,7 +4853,7 @@
   },
   {
    "slug": "731-91-2",
-   "path": "731-91-2",
+   "path": "7/731-91-2",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zur Schutzverordnung Dreilinden / Notkersegg",
@@ -4874,7 +4874,7 @@
   },
   {
    "slug": "731-112-2",
-   "path": "731-112-2",
+   "path": "7/731-112-2",
    "id": null,
    "eli": null,
    "title": "Gebührentarif des Amtes für Baubewilligungen",
@@ -4895,7 +4895,7 @@
   },
   {
    "slug": "733-1-2",
-   "path": "733-1-2",
+   "path": "7/733-1-2",
    "id": null,
    "eli": null,
    "title": "Reglement zu den Massnahmen zur Förderung des Wohnungsbaues und der Wohnungserneuerung",
@@ -4916,7 +4916,7 @@
   },
   {
    "slug": "733-3-2",
-   "path": "733-3-2",
+   "path": "7/733-3-2",
    "id": "CRS 2013, 131",
    "eli": null,
    "title": "Reglement zur Förderung des gemeinnützigen Wohnungsbaus",
@@ -4937,7 +4937,7 @@
   },
   {
    "slug": "733-5-2",
-   "path": "733-5-2",
+   "path": "7/733-5-2",
    "id": null,
    "eli": null,
    "title": "Reglement zur Volksinitiative zur Erhaltung preisgünstiger Wohnungen",
@@ -4958,7 +4958,7 @@
   },
   {
    "slug": "733-6-2",
-   "path": "733-6-2",
+   "path": "7/733-6-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die Mietzinsverbilligung in der Siedlung Remishueb",
@@ -4979,7 +4979,7 @@
   },
   {
    "slug": "742-2-2",
-   "path": "742-2-2",
+   "path": "7/742-2-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die Benennung von Verkehrsanlagen und die Gebäudeadressierung",
@@ -5000,7 +5000,7 @@
   },
   {
    "slug": "751-1-2",
-   "path": "751-1-2",
+   "path": "7/751-1-2",
    "id": null,
    "eli": null,
    "title": "Immissionsschutzreglement",
@@ -5021,7 +5021,7 @@
   },
   {
    "slug": "751-2-2",
-   "path": "751-2-2",
+   "path": "7/751-2-2",
    "id": "CRS 2022-009",
    "eli": null,
    "title": "Reglement für ein gesundes Stadtklima",
@@ -5042,7 +5042,7 @@
   },
   {
    "slug": "751-11-2",
-   "path": "751-11-2",
+   "path": "7/751-11-2",
    "id": null,
    "eli": null,
    "title": "Vollzugsreglement zum Immissionsschutzreglement",
@@ -5063,7 +5063,7 @@
   },
   {
    "slug": "751-15-2",
-   "path": "751-15-2",
+   "path": "7/751-15-2",
    "id": "CRS 2013, 81",
    "eli": null,
    "title": "Gebührentarif für die Feuerungskontrolle",
@@ -5084,7 +5084,7 @@
   },
   {
    "slug": "811-2-2",
-   "path": "811-2-2",
+   "path": "8/811-2-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die Finanzkontrolle",
@@ -5105,7 +5105,7 @@
   },
   {
    "slug": "811-5-2",
-   "path": "811-5-2",
+   "path": "8/811-5-2",
    "id": "CRS 2023-006",
    "eli": null,
    "title": "Reglement über die Reserve Werterhalt Finanzvermögen",
@@ -5126,7 +5126,7 @@
   },
   {
    "slug": "913-1-2",
-   "path": "913-1-2",
+   "path": "9/913-1-2",
    "id": "CRS 1996, 69",
    "eli": null,
    "title": "Reglement über die Kosten der Nachführung der amtlichen Vermessung",
@@ -5147,7 +5147,7 @@
   },
   {
    "slug": "920-2-2",
-   "path": "920-2-2",
+   "path": "9/920-2-2",
    "id": null,
    "eli": null,
    "title": "Reglement über die Zuständigkeit bei der Erhebung von Ordnungsbussen",
@@ -5168,7 +5168,7 @@
   },
   {
    "slug": "930-2-2",
-   "path": "930-2-2",
+   "path": "9/930-2-2",
    "id": "CRS 2008, 19",
    "eli": null,
    "title": "Reglement über den Weiterzug von Verfügungen und Entscheiden unterer Instanzen",
