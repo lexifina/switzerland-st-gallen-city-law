@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-29T15:10:42Z",
+ "generated": "2027-01-02T15:15:41Z",
  "latest": {
   "lexwork-st-gallen-city|switzerland/st-gallen/st-gallen/acts": {
    "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-st-gallen-city-20261229T150715Z",
+   "check_id": "ch-lexwork-st-gallen-city-20270102T150728Z",
    "commits": null,
    "corpus": "switzerland/st-gallen/st-gallen/acts",
    "error": "RuntimeError: switzerland-st-gallen-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-29T15:07:17Z",
+   "finished": "2027-01-02T15:07:30Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-st-gallen-city",
-   "started": "2026-12-29T15:07:15Z",
+   "started": "2027-01-02T15:07:28Z",
    "unexplained": 0,
    "verify": null
   }
